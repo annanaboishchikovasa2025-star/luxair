@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxAir - професійні послуги з кондиціонування</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <!-- логотип і меню -->
+     <div class="container header__inner">
+
+            <img class="logo" src="img/textlogo.png" 
+            alt="Логотип"
+            width="100" height="81">
+
+            <!-- 1. ПЕРЕМИКАЧ (Зберігає стан: відкрито/закрито). Схований через CSS -->
+            <input class="nav-toggle" type="checkbox" id="nav-toggle">
+
+            <!-- 2. КНОПКА-БУРГЕР (Клік по ній через атрибут 'for' перемикає інпут вище) -->
+            <label class="burger" for="nav-toggle">
+                <img src="img/burger.svg" 
+                alt="Бургер меню"
+                width="30" height="21">
+            </label>
+
+            <div class="burger_menu">
+                <nav>
+                    <ul class="menu">
+                        <li><a id="golovna" href="#hero">Головна</a></li>
+                        <li><a href="#services">Послуги</a></li>
+                        <li><a href="#us">Про нас</a></li>
+                        <li><a href="#team">Команда</a></li>
+                        <li><a href="#gallery">Галерея</a></li>
+                        <li><a href="#connect">Контакти</a></li>
+                    </ul>
+                </nav>
+
+                    <div class="numb_btn">
+                        <img class="icon_numb" src="img/icon+numb.svg"
+                        alt="Телефон і номер" 
+                        width="236" height="25">
+                        <a class="btn" href="#connect">Записатись</a>
+                    </div>
+            </div>
+     </div>
+    </header>
+
+
+
+
+        <section class="hero" id="hero">
+            <div class="container hero_inner">
+                <div class="hero_text">
+                    <h2 class="lux_air">Lux AIR</h2>
+                    <h1>Професійні послуги з кондиціонування</h1>
+                    <h3>Залиште турботу про клімат професіоналам</h3>
+                    <a class="btn hero_btn" href="#connect">Записатись</a>
+                </div>
+                <div class="big_logo">
+                    <img src="img/textlogo.png" 
+                    alt="Логотип Lux AIR"
+                    width="513" height="412">
+                </div>
+             </div>
+        </section>
+    
+
+
+  <main>
+
+    <section class="services" id="services">
+      <!-- три картки послуг -->
+        <div class="container serv_inner">
+            <div class="services_title">
+                <h2>Послуги кондиціонування</h2>
+                <h4>Широкий спектр послуг з кондиціонування</h4>
+            </div>
+
+            <div class="cards">
+
+                <article class="card">
+                <div class="card1">
+                    <div class="card_titl">
+                        <img src="img/1cond_icon.svg"
+                        alt="Іконка кондиціонера" 
+                        width="87" height="54"
+                        loading="lazy" decoding="async">
+                        <h4 class="card_title">Встановлення кондиціонерів</h4>
+                    </div>
+                    <p class="card_text">Нове встановлення та заміна кондиціонерівз дотриманням усіх технічних норм та будівельних стандартів.</p>
+                </div>
+                </article>
+
+                <article class="card">
+                <div class="card2">
+                    <div class="card_titl">
+                        <img src="img/2kluch_icon.svg"
+                        alt="Іконка ключа" 
+                        width="53" height="54"
+                        loading="lazy" decoding="async">
+                        <h4 class="card_title">Монтаж вентиляційних систем</h4>
+                    </div>
+                    <p class="card_text">Проектування та монтаж систем вентиляції для житлових і комерційних об'єктів. Гарантуємо ефективний повітрообмін та ідеальний мікроклімат.</p>
+                </div>
+                </article>
+
+                <article class="card">
+                <div class="card3">
+                    <div class="card_titl">
+                        <img src="img/3kluch_cond_icon.svg"
+                        alt="Іконка кондиціонера і ключа" 
+                        width="91" height="64"
+                        loading="lazy" decoding="async">
+                        <h4 class="card_title">Обслуговування кондиціонерів</h4>
+                    </div>
+                    <p class="card_text">Регулярні перевірки, ремонт та чищення для підтримки справності кондиціонера та запобігання серйозним проблемам.</p>
+                </div>
+                </article>
+            </div>
+        </div>
+    </section>
+            
+
+    <section class="us" id="us">
+        <div class="us_inner">
+            <!-- про нас -->
+            <div class="robochiy">
+                    <img src="img/robochiy.png" 
+                    alt="Фото робочого в формі" 
+                    width="467" height="799"
+                    loading="lazy" decoding="async">
+            </div>
+            <div class="ustext">
+                    <h1>Ваш надійний партнер у сфері кондиціонування</h1>
+                    <h3 class="purple">Неперевершений досвід, бездоганна якість, першокласне обслуговування клієнтів</h3>
+                    <h2 class="why_us">Чому обирають нас?</h2>
+                    <div class ="why">
+                        <h4 id ="prof1">• Професійний досвід</h4>
+                        <h4 id ="induv2">• Індивідуальний підхід</h4>
+                        <h4 id ="opt3">• Оптимальні рішення</h4>
+                        <h4 id ="vidd4">• Відданість справі</h4>
+                    </div>
+                    <img class="logo_why_us" src="img/logo_why_us.svg" 
+                    alt="Логотип" 
+                    width="117" height="115"
+                    loading="lazy" decoding="async">
+            </div>
+      </div>
+
+    </section>
+
+    <section class="team" id="team">
+      <!-- команда-->   
+       <div class="team_txt">
+            <h1 class="ourspec">Наш спеціаліст -</h1>
+            <h1 class="pink_txt">професіонал своєї</h1>
+            <h1 class="pink_txt_hide">професіонал</h1>
+            <h1 class="pink_txt_hide">своєї</h1>
+            <h1 class="pink_txt2">справи</h1>
+            <p>Наш майстер - це висококваліфікований спеціаліст з багаторічним досвідом у сфері кондиціонування. Він забезпечує професійне встановлення, обслуговування та ремонт кондиціонерів будь-якої складності, гарантуючи найвищу якість виконання робіт та індивідуальний підхід до кожного клієнта.</p>
+       </div>
+       <img class="charnosh" src="img/charnosh.jpg" 
+       alt="Фото власника компанії" 
+       width="500" height="478"
+       loading="lazy" decoding="async">
+
+    </section>
+
+    <section class="gallery" id="gallery">
+      <!-- галерея-->   
+       <h2>Наша Галерея</h2> 
+       <h3 class="purple">У нас найкраща колекція фотографій кондиціонерів</h3>
+       <div class="images">
+                <img class=" img img1" src="img/cond1.jpg" 
+                alt="Фото золотого кондиціонера" 
+                width="" height=""
+                loading="lazy" decoding="async">
+
+                <img class="img img2" src="img/cond2.jpg" 
+                alt="Фото білого кондиціонера" 
+                width="" height=""
+                loading="lazy" decoding="async">
+
+                <img  class="img img3" src="img/cond3.jpg" 
+                alt="Фото чорного кондиціонера" 
+                width="" height=""
+                loading="lazy" decoding="async">
+
+                <img class="img img4" src="img/cond4.jpg" 
+                alt="Фото іншого білого кондиціонера" 
+                width="" height=""
+                loading="lazy" decoding="async">
+
+                <img class="img img5" src="img/cond5.jpg" 
+                alt="Фото вентиляційної системи" 
+                width="" height=""
+                loading="lazy" decoding="async">
+
+                <img class="img img6" src="img/cond6.jpg" 
+                alt="Фото іншого чорного кондиціонера" 
+                width="" height=""
+                loading="lazy" decoding="async">
+        </div>
+    </section>
+
+
+
+    <section id="connect">
+        <div class="connection">
+            <!-- зв'яжіться з нами -->  
+            <div class="us_txt">
+                <h2>Зв'яжіться з нами</h2>  
+                <h4>Ми на зв'язку 24/7</h4>
+            </div>
+
+
+        
+            <div class="connect_us">
+                <form class="form" action="https://script.google.com/macros/s/AKfycbzpuPV3CEYh7WL-6RVvtUGaADojvS3tkLSlcIIqXYHGpofUBGdVdF8ffGHy5m6Wt-6w/exec" method="post">
+                    <fieldset class="form__group">
+                        <div class="first2str">
+                            <div class="form__item">
+                                <label class="form__label" for="name">Ім'я</label>
+                                <input class="form__field" type="text" id="name" name="name" placeholder="Євген" required>
+                            </div>
+
+                            <div class="form__item">
+                                <label class="form__label" for="phone">Телефон</label>
+                                <input class="form__field" type="tel" id="phone" name="phone"
+                                    pattern="\+?[0-9]{10,13}"
+                                    title="Введіть номер у форматі +380971234567"
+                                    placeholder="+380 ___ ___ __ __" required>
+                            </div>
+                        </div>
+                        <!-- Блок з E-mail -->
+                        <div class="form__item">
+                        <label class="form__label" for="email">E-mail</label>
+                        <input class="form__field" type="email" id="email" name="email"
+                                placeholder="chara.evg@gmail.com" required>
+                        </div>
+
+                        <div class="form__choices">
+                        <label class="choice__item" for="call">
+                            <input type="radio" id="call" name="contact" value="call" checked>
+                            Передзвонити
+                        </label>
+
+                        <label class="choice__item" for="chat">
+                            <input type="radio" id="chat" name="contact" value="chat">
+                            Написати в месенджер
+                        </label>
+                        </div>
+
+                        <div class="form__item">
+                        <label class="form__label" for="note">Коментар</label>
+                        <textarea class="form__field" id="note" name="note" rows="5"
+                                    placeholder="Ваше повідомлення"></textarea>
+                        </div>
+
+                        <div class="form__agree">
+                        <label class="choice__item" for="agree">
+                            <input type="checkbox" id="agree" name="agree" required>
+                            Погоджуюсь на обробку даних
+                        </label>
+                        </div>
+                        <input
+                            type="text"
+                            name="_gotcha"
+                            tabindex="-1"
+                            autocomplete="off"
+                            aria-hidden="true"
+                            style="position:absolute; width:1px; height:1px; opacity:0; pointer-events:none;"
+                        >
+                    </fieldset> 
+                        <button class="connect_btn" type="submit">Надіслати повідомлення</button>
+                </form>
+                <div class="thank-you" id="thank-you" hidden>
+                    <h3>Дякуємо! Заявку надіслано.</h3>
+                    <p>Ми зв'яжемося з вами найближчим часом.</p>
+                </div>
+
+                    <div class="connect">
+                        <h3 class="name">Телефон:</h3>
+                        <p class="number">+38 067 675 59 62</p>
+
+                        <h3 class="name">Адреса:</h3>
+                        <p class="adress">м.Львів вул. Вулецька, 22</p>
+
+                        <h3 class="name">Email:</h3>
+                        <p class="email">chara.evg@gmail.com</p>
+                    </div>
+            </div>
+        </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <!-- контакти, графік, соцмережі -->
+    <div class="container footer__inner">
+        <img class="logo_foot" src="img/textlogo.png" 
+        alt="Логотип"
+        width="103" height="101"
+        loading="lazy" decoding="async">
+        <nav>
+                    <ul class="menu_foot">
+                        <li><a id="golovna" href="#hero">Головна</a></li>
+                        <li><a href="#services">Послуги</a></li>
+                        <li><a href="#us">Про нас</a></li>
+                        <li><a href="#team">Команда</a></li>
+                        <li><a href="#gallery">Галерея</a></li>
+                        <li><a href="#connect">Контакти</a></li>
+                    </ul>
+        </nav>
+        
+                        <div class="merezhi">
+                            <p>Соціальні мережі</p>
+                            <div class="inst_face">
+                                <img class="inst" src="img/inst.svg" 
+                                alt="Іконка інстаграму" 
+                                width="20" height="20"
+                                loading="lazy" decoding="async">
+                                <img class="face" src="img/face.svg" 
+                                alt="Іконка фейсбука" 
+                                width="20" height="20"
+                                loading="lazy" decoding="async">
+                            </div>
+                        </div>
+                        <div class="adresa">
+                            <p>м.Львів вул. Вулецька, 22</p>
+                            <p>+38 067 675 5962</p>
+                            <p>chara.evg@gmail.com</p>
+                        </div>
+
+    </div>
+  </footer>
+
+  <section class="under">
+    <p>Кондиціонування © 2026</p>
+    <p>Політика конфіденційності</p>
+    <p>Умови та положення</p>
+  </section>
+
+
+    <!-- <section class="video">
+
+    <video class="video__media"
+            src="img/5827626-uhd_3840_2160_24fps.mp4"
+            poster="img/videobg.jpg"
+            autoplay muted loop playsinline
+            aria-hidden="true"></video>
+
+    <div class="container video__inner">
+        <h2 class="video__title">Системи кондиціонування</h2>
+    </div>
+
+    </section> -->
+
+    <section class="frame">
+        <h2 class="price">Ціни на послуги</h2>
+            <div class="table-wrap">
+                <table class="price-table">
+                    <caption>Ціни на послуги, актуальні з 01.01.26</caption>
+
+                    <thead>
+                    <tr>
+                        <th scope="col">Послуга</th>
+                        <th scope="col">Тривалість</th>
+                        <th scope="col">Ціна</th>
+                    </tr>
+                    </thead>
+
+                    <tbody>
+                    <tr>
+                        <th scope="row">Встановлення кондиціонера 1-3 поверх</th>
+                        <td>2 год</td>
+                        <td>4000 ₴</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Встановлення кондиціонера 4-7 поверх</th>
+                        <td>2.5 год</td>
+                        <td>5000 ₴</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Встановлення кондиціонера 8+ поверх</th>
+                        <td>3 год</td>
+                        <td>6000 ₴</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Встановлення вентиляційної системи</th>
+                        <td>+3 год</td>
+                        <td>від 7000 ₴</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Чистка кондиціонера</th>
+                        <td>30 хв</td>
+                        <td>1500 ₴</td>
+                    </tr>
+                    </tbody>
+
+                </table>
+
+
+            </div>
+
+        <div class="best_cards">
+            <article class="card bests">
+                <h3>Встановлення 3-ох кондиціонерів</h3>
+                <p class="plan__price">Знижка 200<span>₴</span></p>
+                <a class="btn light" href="#connect">Записатись</a>
+            </article>
+
+            <article class="card bests best">
+                <h3>Встановлення від 7-ми кондиціонерів</h3>
+                <p class="plan__price">Кожен кондиціонер -100<span>₴</span></p>
+                <a class="btn" href="#connect">Записатись</a>
+            </article>
+
+            <article class="card bests">
+                <h3>Встановлення 5-ох кондиціонерів</h3>
+                <p class="plan__price">Знижка 400<span>₴</span></p>
+                <a class="btn light" href="#connect">Записатись</a>
+            </article>
+        </div>
+
+
+
+    </section>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            // 1. Відправка форми та блок подяки
+            const form = document.querySelector(".form");
+            const submitBtn = form ? form.querySelector(".connect_btn") : null;
+            const thankYouBox = document.getElementById("thank-you");
+
+            if (form) {
+                form.addEventListener("submit", function (e) {
+                    e.preventDefault();
+
+                    const formData = new FormData(form);
+                    if (String(formData.get("_gotcha") || "").trim() !== "") {
+                        return;
+                    }
+
+                    // Одразу після натискання ховаємо форму і показуємо блок подяки
+                    form.hidden = true;
+                    if (thankYouBox) {
+                        thankYouBox.classList.add("is-visible");
+                    }
+                    if (submitBtn) {
+                        submitBtn.disabled = true;
+                    }
+
+                    const params = new URLSearchParams();
+                    for (const [key, value] of formData.entries()) {
+                        params.append(key, value);
+                    }
+
+                    fetch(form.action, {
+                        method: "POST",
+                        mode: "no-cors",
+                        body: params
+                    }).catch(function () {
+                        form.hidden = false;
+                        if (thankYouBox) {
+                            thankYouBox.classList.remove("is-visible");
+                        }
+                        if (submitBtn) {
+                            submitBtn.disabled = false;
+                        }
+                        alert("Помилка при відправці. Спробуйте ще раз.");
+                    });
+                });
+            }
+
+            // 2. Поява елементів при скролі
+            const revealItems = document.querySelectorAll(
+                ".card, .ustext h2, .ustext h4, .charnosh, .img1, .img2, .img3, .img4, .img5, .img6"
+            );
+
+            if (revealItems.length) {
+                const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+                if (prefersReducedMotion || !("IntersectionObserver" in window)) {
+                    revealItems.forEach(function (el) {
+                        el.classList.add("is-visible");
+                    });
+                } else {
+                    const observer = new IntersectionObserver(function (entries, obs) {
+                        entries.forEach(function (entry) {
+                            if (entry.isIntersecting) {
+                                entry.target.classList.add("is-visible");
+                                obs.unobserve(entry.target);
+                            }
+                        });
+                    }, {
+                        threshold: 0.1,
+                        rootMargin: "0px 0px -40px 0px"
+                    });
+
+                    revealItems.forEach(function (el) {
+                        observer.observe(el);
+                    });
+                }
+            }
+
+            // 3. Точний плавний скрол до якірних розділів із корекцією після довантаження
+            document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+                link.addEventListener("click", function (e) {
+                    const targetId = this.getAttribute("href");
+                    if (!targetId || targetId === "#") return;
+
+                    const targetEl = document.querySelector(targetId);
+                    if (!targetEl) return;
+
+                    e.preventDefault();
+
+                    function getTargetTop() {
+                        const marginTop = parseFloat(getComputedStyle(targetEl).scrollMarginTop) || 0;
+                        return Math.max(0, targetEl.getBoundingClientRect().top + window.scrollY - marginTop);
+                    }
+
+                    window.scrollTo({
+                        top: getTargetTop(),
+                        behavior: "smooth"
+                    });
+
+                    setTimeout(function () {
+                        const correctedTop = getTargetTop();
+                        if (Math.abs(window.scrollY - correctedTop) > 4) {
+                            window.scrollTo({
+                                top: correctedTop,
+                                behavior: "smooth"
+                            });
+                        }
+                    }, 700);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
