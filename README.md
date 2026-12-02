@@ -12,3 +12,10 @@
 
 ## Технології
 HTML5, CSS3, Flexbox, медіа-запити.
+
+## Структура
+```text
+index.html      головна сторінка
+css/style.css   усі стилі
+fonts/          шрифти
+img/            зображення та SVG
